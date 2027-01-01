@@ -1,26 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ashihh07&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238415656%3Fu%3Df31db324cae19a8d6b007a1104a5a077404e81bc%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=ashihh07&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238415656%3Fu%3Df31db324cae19a8d6b007a1104a5a077404e81bc%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Ashik A's projects" />
-</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Ashik A, learning cybersecurity, web, and creative tech"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ashihh07&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=ashihh07&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+### Projects
 
-<a href="https://github.com/ashihh07">GitHub</a>
+<a href="https://github.com/ashihh07/ssh-auth-monitor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ssh-auth-monitor-light.svg"><img src="assets/ssh-auth-monitor-dark.svg" width="49%" alt="ssh-auth-monitor"></picture></a> <a href="https://github.com/ashihh07/network-connection-watcher"><picture><source media="(prefers-color-scheme: light)" srcset="assets/network-connection-watcher-light.svg"><img src="assets/network-connection-watcher-dark.svg" width="49%" alt="network-connection-watcher"></picture></a>
+<a href="https://github.com/ashihh07/phishing-email-analyzer"><picture><source media="(prefers-color-scheme: light)" srcset="assets/phishing-email-analyzer-light.svg"><img src="assets/phishing-email-analyzer-dark.svg" width="49%" alt="phishing-email-analyzer"></picture></a> <a href="https://ashihh07.github.io/linux-for-beginners/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/linux-for-beginners-light.svg"><img src="assets/linux-for-beginners-dark.svg" width="49%" alt="linux-for-beginners"></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ashihh07&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=ashihh07&mode=dark&v=2026-11-11" width="100%" alt="About Ashik A: Learning cybersecurity, web, and creative tech. · Building projects step by step" />
-</picture>
+### Activity
 
-### Up close
-
-<a href="https://github.com/ashihh07/ssh-auth-monitor"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=0&r=ssh-auth-monitor&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=0&r=ssh-auth-monitor&mode=dark&v=2026-11-11" width="49%" alt="ssh-auth-monitor: Real-time SSH auth log monitor with brute-force detection — tails auth logs, flags repeated failed logins from the same IP, and logs alerts to CSV." /></picture></a> <a href="https://github.com/ashihh07/network-connection-watcher"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=1&r=network-connection-watcher&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=1&r=network-connection-watcher&mode=dark&v=2026-11-11" width="49%" alt="network-connection-watcher: Real-time network connection watcher — flags suspicious ports and possible beaconing behavior, logs alerts to CSV." /></picture></a>
-<a href="https://github.com/ashihh07/phishing-email-analyzer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=2&r=phishing-email-analyzer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=2&r=phishing-email-analyzer&mode=dark&v=2026-11-11" width="49%" alt="phishing-email-analyzer: Static phishing email triage tool for .eml files. Checks headers, SPF/DKIM/DMARC, links, attachments. Python, no dependencies." /></picture></a> <a href="https://ashihh07.github.io/linux-for-beginners/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=3&r=linux-for-beginners&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ashihh07&i=3&r=linux-for-beginners&mode=dark&v=2026-11-11" width="49%" alt="linux-for-beginners: A complete beginner-friendly Linux guide from absolute basics to practical skills." /></picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ashihh07&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=ashihh07&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"><img src="assets/activity-dark.svg" width="100%" alt="Contributions in the last 26 weeks"></picture>
