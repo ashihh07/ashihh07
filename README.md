@@ -1,5 +1,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Ashik A, learning cybersecurity, web, and creative tech"></picture>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/creds-light.svg"><img src="assets/creds-dark.svg" width="100%" alt="Google Cybersecurity Professional Certificate, Certified LLM Security Expert, Techmindz cybersecurity program"></picture>
+
 ### Projects
 
 <a href="https://github.com/ashihh07/ssh-auth-monitor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ssh-auth-monitor-light.svg"><img src="assets/ssh-auth-monitor-dark.svg" width="49%" alt="ssh-auth-monitor"></picture></a> <a href="https://github.com/ashihh07/network-connection-watcher"><picture><source media="(prefers-color-scheme: light)" srcset="assets/network-connection-watcher-light.svg"><img src="assets/network-connection-watcher-dark.svg" width="49%" alt="network-connection-watcher"></picture></a>
